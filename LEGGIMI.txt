@@ -1,3 +1,2 @@
-MATTEO FIT — installazione
-Apri index.html su computer per usare la versione autonoma senza internet. Il salvataggio dei file locali dipende dal browser.
-Per installare sul telefono come PWA, pubblica i file della cartella su un hosting statico HTTPS (ad esempio GitHub Pages o Netlify), apri il relativo indirizzo dal telefono, attendi il primo caricamento online. Android/Chrome: menu > Installa app o Aggiungi a schermata Home. iPhone/Safari: Condividi > Aggiungi alla schermata Home. Apri l'app e prova in modalità aereo. Non serve un server per i dati: restano nel dispositivo. Esporta regolarmente il backup dal diario. Non cancellare i dati del sito.
+Matteo Fit v2.0
+Prima esporta il backup dalla v1. Carica i file nella stessa root GitHub Pages, sostituendo index.html e sw.js. Apri online, chiudi e riapri la web app se compare ancora v1.0; verifica diario e modalità aereo. Le 44 illustrazioni schematiche sono incorporate nell HTML. Le vecchie sedute A/B vengono convertite in memoria mantenendo carichi e serie. Non cancellare dati Safari.
