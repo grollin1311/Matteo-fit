@@ -1,0 +1,3 @@
+MATTEO FIT — installazione
+Apri index.html su computer per usare la versione autonoma senza internet. Il salvataggio dei file locali dipende dal browser.
+Per installare sul telefono come PWA, pubblica i file della cartella su un hosting statico HTTPS (ad esempio GitHub Pages o Netlify), apri il relativo indirizzo dal telefono, attendi il primo caricamento online. Android/Chrome: menu > Installa app o Aggiungi a schermata Home. iPhone/Safari: Condividi > Aggiungi alla schermata Home. Apri l'app e prova in modalità aereo. Non serve un server per i dati: restano nel dispositivo. Esporta regolarmente il backup dal diario. Non cancellare i dati del sito.
