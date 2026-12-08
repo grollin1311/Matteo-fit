@@ -1,2 +1,1 @@
-Matteo Fit v2.0
-Prima esporta il backup dalla v1. Carica i file nella stessa root GitHub Pages, sostituendo index.html e sw.js. Apri online, chiudi e riapri la web app se compare ancora v1.0; verifica diario e modalità aereo. Le 44 illustrazioni schematiche sono incorporate nell HTML. Le vecchie sedute A/B vengono convertite in memoria mantenendo carichi e serie. Non cancellare dati Safari.
+Matteo Fit 2.1 — sostituire i file nella root dello stesso repository. Backup prima dell’aggiornamento. Grafico pesate locale e durata dinamica. Stessa chiave dati.
