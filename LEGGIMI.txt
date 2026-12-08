@@ -1,1 +1,2 @@
-Matteo Fit 2.1 — sostituire i file nella root dello stesso repository. Backup prima dell’aggiornamento. Grafico pesate locale e durata dinamica. Stessa chiave dati.
+Matteo Fit 2.1.1 — Update Fix
+Caricare index.html e sw.js nella root del repository esistente. Non cambiare URL o cancellare i dati. Esportare prima un backup. La nuova versione usa rete prioritaria per le navigazioni e cache offline come fallback.
