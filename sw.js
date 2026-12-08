@@ -1,4 +1,4 @@
-const C='matteofit-v2.1.1';
+const C='matteofit-v2.2';
 const assets=['./index.html','./manifest.webmanifest','./icon.png','./icon512.png'];
 const index=new URL('./index.html',self.registration.scope).href;
 self.addEventListener('install',e=>e.waitUntil((async()=>{const c=await caches.open(C);await c.addAll(assets.map(a=>new Request(new URL(a,self.registration.scope),{cache:'reload'})));await self.skipWaiting();})()));
